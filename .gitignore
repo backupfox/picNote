@@ -1,1 +1,19 @@
 TODO.md
+
+# Gradle
+.gradle/
+build/
+
+# Android build outputs
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
